@@ -1,0 +1,56 @@
+{
+  "asset_name": "Warehouse_Collision_Mesh_v01",
+  "level": "warehouse_district",
+  "format": "collision_mesh_json",
+  "version": "1.0.0",
+  "created_by": "sarahthompsonnz1989-bot",
+  "created_at": "2026-08-03T12:00:00Z",
+  "geometry": {
+    "type": "collision_mesh",
+    "vertex_count": 4520,
+    "triangle_count": 8904,
+    "bounds": {
+      "min": [-124.5, 0.0, -89.2],
+      "max": [124.5, 18.3, 89.2]
+    }
+  },
+  "collision_layers": [
+    {
+      "name": "ground_floor",
+      "layer_id": "COL_GROUND",
+      "material": "concrete_rough",
+      "friction": 0.85,
+      "restitution": 0.1
+    },
+    {
+      "name": "mezzanine_level",
+      "layer_id": "COL_METAL",
+      "material": "metal_grate",
+      "friction": 0.65,
+      "restitution": 0.05
+    },
+    {
+      "name": "shipping_containers",
+      "layer_id": "COL_CONTAINER",
+      "material": "corrugated_steel",
+      "friction": 0.7,
+      "restitution": 0.02
+    }
+  ],
+  "triggers": [
+    {
+      "id": "trigger_spawn_zone_alpha",
+      "type": "spawn_zone",
+      "position": [0, 0.5, -40],
+      "radius": 8.0,
+      "team": "attackers"
+    },
+    {
+      "id": "trigger_objective_dropoff",
+      "type": "objective_zone",
+      "position": [80, 2.5, 60],
+      "extents": [10, 5, 10]
+    }
+  ],
+  "notes": "Initial pass — ground floor and shipping container layout complete. Mezzanine catwalks need extra edge collision in next pass."
+}
